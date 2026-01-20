@@ -10,6 +10,7 @@ __pycache__/
 # Output files
 output.html
 robot-ascii.txt
+robot.jpeg
 
 # Other converters (not needed for aria-bot)
 ascii-robot-emoji.py
