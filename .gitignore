@@ -1,0 +1,26 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.claude/
+
+# Output files
+output.html
+robot-ascii.txt
+
+# Other converters (not needed for aria-bot)
+ascii-robot-emoji.py
+ascii-robot-emoji-v2.py
+ascii-robot-hd.py
+ascii-robot.py
+ascii-robot.js
+print-robot.py
+
+# Archive
+archive/
+
+# Documentation (project-specific)
+CLAUDE.md
